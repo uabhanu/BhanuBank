@@ -1,0 +1,15 @@
+bin/
+obj/
+.idea/
+Folder.DotSettings.user
+*.DotSettings.user
+# .NET & Android build artifacts
+**/bin/
+**/obj/
+*.apk
+*.aab
+.idea/
+.vs/
+*.keystore
+*.jks
+publish/
